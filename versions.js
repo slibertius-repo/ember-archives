@@ -3,6 +3,11 @@
 // Installers are served straight from the downloads/ folder of this repo.
 window.EMBER_DOWNLOAD_BASE = 'downloads/';
 window.EMBER_VERSIONS = [
+  { version: '1.3.3', date: 'Nov 2026', origin: 'rebuilt', file: 'Ember-Setup-1.3.3.exe', bytes: 92981522,
+    sha256: 'bb96975e4cbbad067eea9e5635e745673fb5364c72fe3c8711f2e9824f8e9fc4',
+    summary: 'Fixes the new-tab page when it opens as ember://newtab.',
+    notes: ['The new-tab page’s logo, clock and shortcuts now load when it’s reached through an ember://newtab/ address.',
+            'The address bar stays blank on ember://newtab/ as well.'] },
   { version: '1.3.2', date: 'Nov 2026', origin: 'rebuilt', file: 'Ember-Setup-1.3.2.exe', bytes: 92981215,
     sha256: '00527c2fb7a09043debbf65e309c925cb1a3be739f00cf45f512c0aa9b832558',
     summary: 'Close workspaces, and the store button sits right on top of “Add to Chrome”.',
