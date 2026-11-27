@@ -3,6 +3,8 @@
   const V = window.EMBER_VERSIONS || [];
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const BASE = window.EMBER_DOWNLOAD_BASE || 'downloads/';
+  const dlUrl = (v) => (/^https?:/.test(BASE) ? `${BASE}v${v.version}/${v.file}` : BASE + v.file);
   const mb = (b) => (b / 1048576).toFixed(1) + ' MB';
 
   const total = V.reduce((n, v) => n + v.bytes, 0);
@@ -16,7 +18,7 @@
           <h3><span class="ver">${esc(v.version)}</span>${i === 0 ? '<span class="tag new">Newest in archive</span>' : ''}<span class="tag ${v.origin}">${v.origin === 'original' ? 'Original file' : 'Rebuilt'}</span></h3>
           <p class="sum">${esc(v.summary)}</p>
         </div>
-        <a class="dl" href="downloads/${encodeURIComponent(v.file)}" download>Download .exe<small>${mb(v.bytes)}</small></a>
+        <a class="dl" href="${esc(dlUrl(v))}" download>Download .exe<small>${mb(v.bytes)}</small></a>
       </div>
       <details>
         <summary>What’s in ${esc(v.version)}</summary>
