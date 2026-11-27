@@ -1,8 +1,7 @@
 // Every archived Ember release, newest first. "origin": "original" = the exact installer that was
 // shipped; "rebuilt" = rebuilt later from the matching source state (may differ byte-for-byte).
-// Installers are attached to GitHub Releases (one release per version, tagged v<version>).
-// Change this one line if they live somewhere else (use 'downloads/' to serve them from this site).
-window.EMBER_DOWNLOAD_BASE = 'https://github.com/slibertius-repo/ember-archives/releases/download/';
+// Installers are served straight from the downloads/ folder of this repo.
+window.EMBER_DOWNLOAD_BASE = 'downloads/';
 window.EMBER_VERSIONS = [
   { version: '1.3.2', date: 'Nov 2026', origin: 'rebuilt', file: 'Ember-Setup-1.3.2.exe', bytes: 92981215,
     sha256: '00527c2fb7a09043debbf65e309c925cb1a3be739f00cf45f512c0aa9b832558',
