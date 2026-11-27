@@ -3,6 +3,13 @@
 // Installers are served straight from the downloads/ folder of this repo.
 window.EMBER_DOWNLOAD_BASE = 'downloads/';
 window.EMBER_VERSIONS = [
+  { version: '1.3.4', date: 'Nov 2026', origin: 'original', file: 'Ember-Setup-1.3.4.exe', bytes: 92987012,
+    sha256: 'cf03cabce4eebddc57e37a243722f8d2d15432f109561b00f4d9f96b631f4b87',
+    summary: 'A resolution slider that goes down to 1×1, a hidden joke page, and a plain-English crash window.',
+    notes: ['Resolution slider in ember://settings: web pages are shown as a blocky low-resolution copy, all the way down to a single 1×1 pixel. Ember’s own pages are never shrunk.',
+            'A second copy of the slider on a hidden page, kept in sync with Settings.',
+            'Crash window: when a tab, the main window or Ember itself stops working, it says in plain English what happened and what to do. If it happens while the resolution is turned down, the slider is put back to 100%.',
+            'Slider changes are gathered up, which stops dragging the slider from crashing Ember.'] },
   { version: '1.3.3', date: 'Nov 2026', origin: 'rebuilt', file: 'Ember-Setup-1.3.3.exe', bytes: 92981522,
     sha256: 'bb96975e4cbbad067eea9e5635e745673fb5364c72fe3c8711f2e9824f8e9fc4',
     summary: 'Fixes the new-tab page when it opens as ember://newtab.',
